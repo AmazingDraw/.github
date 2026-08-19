@@ -7,4 +7,4 @@
 **交流**：[Telegram](https://t.me/AmazingDraw)  
 **问题**：[Issues](https://github.com/AmazingDraw/AmazingDraw/issues)
 
-clone 不含平台内核，请按下 zip 文件名选对应 Python。赞助只收 EVM：`0x50a20BBCeB61eb5FbBD66302EaE0B4616C9FBDD3`。
+clone 不含平台内核，请按下 zip 文件名选对应 Python。
