@@ -2,7 +2,7 @@
 
 ## 抽卡引擎
 
-[AmazingDraw](https://github.com/AmazingDraw/AmazingDraw) — 抽卡引擎，带 WebUI 与 CLI。支持 macOS 与 Windows（Git Bash）。解压后也可直接当 skill 给 agent 用。
+[AmazingDraw](https://github.com/AmazingDraw/AmazingDraw) — 抽卡引擎，带 WebUI 与 CLI。支持 macOS 与 Windows（Git Bash）。解压后直接作为 skill 给 AI Agent。
 
 ![总架构](architecture-light.svg)
 
