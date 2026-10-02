@@ -7,10 +7,3 @@
 ![总架构](architecture-light.svg)
 
 安装包：[Releases](https://github.com/AmazingDraw/AmazingDraw/releases)（darwin / windows × Python 3.9 / 3.12）
-
-## telegram 桥
-
-| 仓库 | 说明 |
-| :--- | :--- |
-| [cursor-telegram-bridge](https://github.com/AmazingDraw/cursor-telegram-bridge) | 用 Telegram 控制 Mac 上的 Cursor 本地 Agent：选目录开会话，手机发指令，同一条消息里看工具调用和回复 |
-| [copilot-telegram-bridge](https://github.com/AmazingDraw/copilot-telegram-bridge) | 把 GitHub Copilot 桌面 / 无头会话接到 Telegram：多 bot、权限确认、模型切换 |
