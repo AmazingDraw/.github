@@ -6,4 +6,4 @@
 
 ![总架构](architecture-light.svg)
 
-安装包：[Releases](https://github.com/AmazingDraw/AmazingDraw/releases)（darwin / windows × Python 3.9 / 3.12）
+安装包：[Releases](https://github.com/AmazingDraw/AmazingDraw/releases)（darwin / windows × 3.12）
